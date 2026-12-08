@@ -19,6 +19,10 @@ Deep-dive guides, grouped by audience.
 - **[Platform Architecture](platform-architecture.md)** — distributed scheduling, recovery, reconciliation, rate limiting, worker nodes.
 - **[Multi-Provider Execution](multi-provider.md)** — routing agents to Anthropic, OpenAI, Gemini, or Ollama; executor vs provider.
 
+## Security and governance
+
+- **[AgentForge as a Secure Software Factory](secure-software-factory.md)** — proposed architecture, open-source evaluation and release plan for aligning with the Agent Baseline controls and the Secure Software Factory reference architecture.
+
 ## Extending AgentForge
 
 - **[Templates](templates.md)** — catalog of bundled pipeline templates (`simple-sdlc`, `api-builder`, `code-review`, `content-generation`, `data-pipeline`, `seo-review`) with use-case guidance.
